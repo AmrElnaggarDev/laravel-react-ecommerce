@@ -1,12 +1,15 @@
 ﻿# Database Documentation
 
-This document describes the current database setup, role/permission schema, enums, and seeders implemented in the project.
+This document describes the current database setup, role/permission schema, enums, seeders, and domain tables implemented in the project.
 
 ## Database Configuration
 
 - **Connection / Engine:** SQLite (current development setup).
 - **Core Application Migrations:** users, cache, and jobs tables.
 - **Authorization Tables:** Added via spatie/laravel-permission migration (oles, permissions, model_has_roles, model_has_permissions, and ole_has_permissions).
+- **Domain Tables:**
+  - departments (2026_11_29_141136_create_departments_table.php): columns id, 
+ame, slug (unique), meta_title (nullable), meta_description (nullable), ctive (boolean, default 	rue), and 	imestamps. Mapped to App\Models\Department and managed in Filament via DepartmentResource (restricted to Admin via canViewAny()).
 
 ## Roles and Permissions Design
 
@@ -30,4 +33,4 @@ This document describes the current database setup, role/permission schema, enum
 
 ## Notes & Future Schema Additions
 
-- This document reflects the current schema and authorization setup only. Product catalog, categories, orders, carts, and checkout tables will be documented as those features are implemented.
+- This document reflects the current schema and authorization setup only. Categories, products, product variations, orders, carts, and checkout tables will be documented as those features are implemented.
