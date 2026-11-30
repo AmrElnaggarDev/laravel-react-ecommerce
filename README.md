@@ -10,6 +10,7 @@ An e-commerce web application built with Laravel, React, TypeScript, and Inertia
 - Storefront Navbar component implemented and integrated into application layouts and pages.
 - Role-based access control configured with spatie/laravel-permission, RolesEnum, PermissionsEnum, User model (HasRoles), and role/user seeders.
 - Filament admin panel installed and configured with authentication redirects and routes.
+- Departments feature implemented with departments migration, Department model, and Filament DepartmentResource (with automatic slug generation and Admin access check).
 
 ## Tech Stack
 
